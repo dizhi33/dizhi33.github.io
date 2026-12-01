@@ -39,10 +39,10 @@ var emails = [
 ];
 
 var urls=[
+	'sozxjlyrs.cc',
+	'qavemcqu.cc',
+	'jnhutlvk.cc',
 	'rzyylpzwm.cc',
-	'itcjuvrvh.cc',
-	'snysdqvb.cc',
-	'dqkscwyd.cc',
 ];          
       
                                                                                  
