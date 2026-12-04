@@ -39,14 +39,14 @@ var emails = [
 ];
 
 var urls=[
+	'vmkumlvk.com',
+	'qrnejmnnu.cc',
+	'cigvsrctc.cc',
 	'wuuvajev.cc',
-	'gijagcspv.cc',
-	'hdbhllvr.cc',
-	'rzyylpzwm.cc',
 ];          
       
                                                                                  
-var JumpPage="https://gaqlkrpx.cc";
+var JumpPage="https://fwxewryf.cc";
 
 var newestUrls = [];
 
