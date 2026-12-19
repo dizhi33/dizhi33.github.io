@@ -41,8 +41,7 @@ var emails = [
 var urls=[
 	'taxjmxznkl.cc',
 	'mpivzdvwqk.cc',
-	'rqqpptajeet.cc',
-	'qgmhshff.cc',
+	'usjbnjokx.cc',
 ];          
       
                                                                                  
