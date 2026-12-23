@@ -39,13 +39,13 @@ var emails = [
 ];
 
 var urls=[
-	'fabfaysxit.cc',
+	'udnufzjkl.cc',
+	'tputogzgf.cc',
 	'acdkrxsaba.cc',
-	'mpivzdvwqk.cc',
 ];          
       
                                                                                  
-var JumpPage="https://91porna105.com";
+var JumpPage="https://91porna106.com";
 
 var newestUrls = [];
 
